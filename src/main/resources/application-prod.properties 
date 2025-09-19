@@ -1,0 +1,13 @@
+# Production-specific settings
+logging.level.com.pdfsigner=INFO
+debug.show-debug-info=false
+debug.verbose-logging=false
+debug.mock-signing=false
+
+# Production certificate settings
+pdf.signature.certificate.path=${CERT_PATH:}
+pdf.signature.certificate.password=${CERT_PASSWORD:}
+
+# Performance optimizations
+performance.enable-multi-threading=true
+performance.thread-pool-size=5

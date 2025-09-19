@@ -1,0 +1,9 @@
+# Development-specific settings
+logging.level.com.pdfsigner=DEBUG
+debug.show-debug-info=true
+debug.verbose-logging=true
+debug.mock-signing=true
+
+# Relaxed validation for development
+pdf.signature.certificate.path=dev-cert.p12
+pdf.signature.certificate.password=devpassword
